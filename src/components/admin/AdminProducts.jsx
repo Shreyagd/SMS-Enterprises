@@ -1336,6 +1336,47 @@ export default function AdminProducts() {
           display: flex;
           gap: 8px;
         }
+        .admin-products-root { width: 100%; min-width: 0; }
+        @media (min-width: 901px) {
+          .admin-products-root .products-mgmt-toolbar { flex-wrap: wrap; gap: 12px; }
+          .admin-products-root .toolbar-actions { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+          .admin-products-root .products-table-card { max-width: 100%; }
+          .admin-products-root .table-responsive { width: 100%; max-height: 70vh; overflow-x: scroll; overflow-y: auto; scrollbar-color: #94a3b8 #e2e8f0; scrollbar-width: auto; }
+          .admin-products-root .table-responsive::-webkit-scrollbar { width: 12px; height: 12px; }
+          .admin-products-root .table-responsive::-webkit-scrollbar-track { background: #e2e8f0; }
+          .admin-products-root .table-responsive::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 6px; }
+          .admin-products-root .admin-table { min-width: 1300px; }
+          .admin-products-root .admin-table th { position: sticky; top: 0; z-index: 1; }
+      }
+      @media (max-width: 900px) {
+          .admin-products-root { min-width: 0; }
+          .products-mgmt-toolbar { flex-direction: column; align-items: stretch; gap: 12px; }
+          .products-mgmt-toolbar .toolbar-actions { display: flex; flex-wrap: wrap; align-items: stretch; width: 100%; }
+          .products-mgmt-toolbar .search-box { flex: 1 1 100%; min-width: 0; }
+          .products-mgmt-toolbar .search-input { width: 100%; min-width: 0; }
+          .products-mgmt-toolbar .toolbar-actions .btn { flex: 1 1 140px; width: auto; justify-content: center; }
+          .admin-products-root .products-table-card { overflow: visible; background: transparent; border: 0; box-shadow: none; }
+          .admin-products-root .table-responsive { overflow: visible; }
+          .admin-products-root .admin-table { display: block; width: 100%; min-width: 0; }
+          .admin-products-root .admin-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; }
+          .admin-products-root .admin-table tbody { display: grid; gap: 12px; }
+          .admin-products-root .admin-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; }
+          .admin-products-root .admin-table td { display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 6px; border: 0; overflow-wrap: anywhere; }
+          .admin-products-root .admin-table td::before { font-size: 0.72rem; font-weight: 700; color: #64748b; }
+          .admin-products-root .admin-table td:nth-child(1), .admin-products-root .admin-table td:nth-child(9), .admin-products-root .admin-table td:nth-child(10) { grid-column: 1 / -1; }
+          .admin-products-root .admin-table td:nth-child(1)::before { content: "Product"; }
+          .admin-products-root .admin-table td:nth-child(2)::before { content: "Category"; }
+          .admin-products-root .admin-table td:nth-child(3)::before { content: "Thickness"; }
+          .admin-products-root .admin-table td:nth-child(4)::before { content: "Width"; }
+          .admin-products-root .admin-table td:nth-child(5)::before { content: "Core Size"; }
+          .admin-products-root .admin-table td:nth-child(6)::before { content: "Elongation"; }
+          .admin-products-root .admin-table td:nth-child(7)::before { content: "Badge"; }
+          .admin-products-root .admin-table td:nth-child(8)::before { content: "Featured"; }
+          .admin-products-root .admin-table td:nth-child(9)::before { content: "Applications"; }
+          .admin-products-root .admin-table td:nth-child(10)::before { content: "Actions"; }
+          .admin-products-root .table-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+          .admin-products-root .table-actions .btn-action { min-width: 40px; min-height: 40px; }
+        }
       `}</style>
     </div>
   );
