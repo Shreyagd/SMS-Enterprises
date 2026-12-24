@@ -742,6 +742,21 @@ export default function ProductsPage({ categorySlug, onSelectCategory, setActive
             padding: 16px;
           }
         }
+      /* Product catalogue visual refresh */
+      .products-header-section { position: relative; overflow: hidden; isolation: isolate; background: linear-gradient(115deg, #102338, #164c42); padding: clamp(56px, 6vw, 80px) 0; }
+      .products-header-section::after { content: ""; position: absolute; inset: 0 0 0 40%; z-index: 0; pointer-events: none; background: linear-gradient(90deg, #112f3b 0%, rgba(17, 47, 59, .52) 50%, rgba(17, 47, 59, .18) 100%), url('/images/prod_stretch_film.jpg') center 30% / cover no-repeat; }
+      .products-header-section > .container { position: relative; z-index: 1; }
+      .products-eyebrow { color: #bbf2cc; background: rgba(255,255,255,.1); border: 1px solid rgba(196,244,212,.3); border-radius: 999px; padding: 6px 12px; }
+      .products-hero-title { font-size: clamp(2rem, 3vw, 2.8rem); line-height: 1.12; max-width: 680px; }
+      .products-hero-sub { color: #e1eeea; }
+      .products-body-section { background: #f5f8f6; }
+      .products-page-root .sidebar-card { border-radius: 16px; box-shadow: 0 8px 28px rgba(21, 53, 42, .06); }
+      .products-page-root .product-item-card { border: 1px solid #dfe9e3; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 28px rgba(21, 53, 42, .07); transition: transform .2s ease, box-shadow .2s ease; }
+      .products-page-root .product-item-card:hover { transform: translateY(-4px); box-shadow: 0 14px 32px rgba(21, 53, 42, .14); }
+      .products-page-root .product-thumb-wrap { height: 220px; }
+      .products-page-root .product-card-info { padding: 20px; }
+      @media (max-width: 768px) { .products-header-section::after { inset: 0; opacity: .3; } .products-hero-title { max-width: 100%; } }
+      @media (max-width: 580px) { .products-page-root .product-thumb-wrap { height: 210px; } .products-page-root .product-card-info { padding: 16px; } }
       `}</style>
     </div>
   );
