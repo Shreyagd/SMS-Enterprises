@@ -1336,7 +1336,19 @@ export default function AdminProducts() {
           display: flex;
           gap: 8px;
         }
-        @media (max-width: 900px) {
+        .admin-products-root { width: 100%; min-width: 0; }
+        @media (min-width: 901px) {
+          .admin-products-root .products-mgmt-toolbar { flex-wrap: wrap; gap: 12px; }
+          .admin-products-root .toolbar-actions { display: flex; flex-wrap: wrap; gap: 8px; min-width: 0; }
+          .admin-products-root .products-table-card { max-width: 100%; }
+          .admin-products-root .table-responsive { width: 100%; max-height: 70vh; overflow-x: scroll; overflow-y: auto; scrollbar-color: #94a3b8 #e2e8f0; scrollbar-width: auto; }
+          .admin-products-root .table-responsive::-webkit-scrollbar { width: 12px; height: 12px; }
+          .admin-products-root .table-responsive::-webkit-scrollbar-track { background: #e2e8f0; }
+          .admin-products-root .table-responsive::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 6px; }
+          .admin-products-root .admin-table { min-width: 1300px; }
+          .admin-products-root .admin-table th { position: sticky; top: 0; z-index: 1; }
+      }
+      @media (max-width: 900px) {
           .admin-products-root { min-width: 0; }
           .products-mgmt-toolbar { flex-direction: column; align-items: stretch; gap: 12px; }
           .products-mgmt-toolbar .toolbar-actions { display: flex; flex-wrap: wrap; align-items: stretch; width: 100%; }
