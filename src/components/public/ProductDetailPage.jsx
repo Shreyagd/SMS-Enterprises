@@ -56,7 +56,14 @@ export default function ProductDetailPage({ slug, setActivePage, onOpenQuoteModa
     );
   }
 
-  const sections = product.sections || [];
+  const sections = (product.sections || []).map((section) => {
+    const { content } = section;
+    if (content === undefined) return section;
+    if (content && Array.isArray(content.head) && Array.isArray(content.rows)) return { ...section, table: content };
+    if (section.type === 'text' || typeof content === 'string') return { ...section, text: Array.isArray(content) ? content : [content] };
+    if (Array.isArray(content)) return { ...section, list: content };
+    return section;
+  });
   const quickSpecs = [
     ['Thickness', product.thickness],
     ['Width / Size', product.width],
