@@ -465,3 +465,13 @@ img {
     border-radius: var(--radius-md);
   }
 }
+
+
+/* Page banners */
+.about-page-root .about-header-section, .contact-page-root .contact-header-section { padding: clamp(64px, 7vw, 92px) 0; border: 0; color: #fff; }
+.about-page-root .about-header-section { background: linear-gradient(90deg, rgba(11, 39, 49, .90), rgba(11, 39, 49, .72)), url('/images/factory_building.jpg') center 45% / cover no-repeat; }
+.contact-page-root .contact-header-section { background: linear-gradient(90deg, rgba(11, 39, 49, .90), rgba(11, 39, 49, .72)), url('/images/packaging_showroom.jpg') center 50% / cover no-repeat; }
+.about-page-root .about-header-section .section-title-wrap, .contact-page-root .contact-header-section .section-title-wrap { margin-bottom: 0; }
+.about-page-root .about-header-section .section-title, .contact-page-root .contact-header-section .section-title { color: #fff; font-size: clamp(2rem, 3.4vw, 3rem); letter-spacing: -.02em; margin: 0 0 12px; }
+.about-page-root .about-header-section .section-subtitle, .contact-page-root .contact-header-section .section-subtitle { color: #e4f0ec; max-width: 680px; margin: 0 auto; line-height: 1.6; }
+.careers-root .careers-hero { background: linear-gradient(90deg, rgba(11, 39, 49, .96) 0%, rgba(11, 39, 49, .83) 55%, rgba(11, 39, 49, .62) 100%), url('/images/extrusion_plant.jpg') center 45% / cover no-repeat; }
